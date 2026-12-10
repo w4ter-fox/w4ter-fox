@@ -7,6 +7,6 @@ text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", 
 </style>
 <text x="1" y="16" class="t">Languages</text>
 <clipPath id="r"><rect x="1" y="30" width="478" height="8" rx="4"/></clipPath>
-<g clip-path="url(#r)"><rect x="1.00" y="30" width="464.72" height="8" fill="#3572A5"/><rect x="467.72" y="30" width="11.28" height="8" fill="#3178c6"/></g>
-<circle cx="5.00" cy="58" r="4" fill="#3572A5"/><text x="15.00" y="62" class="n">Python<tspan class="p" dx="6">97.6%</tspan></text><circle cx="164.33" cy="58" r="4" fill="#3178c6"/><text x="174.33" y="62" class="n">TypeScript<tspan class="p" dx="6">2.4%</tspan></text>
+<g clip-path="url(#r)"><rect x="1.00" y="30" width="460.74" height="8" fill="#3572A5"/><rect x="463.74" y="30" width="10.97" height="8" fill="#3178c6"/><rect x="476.71" y="30" width="2.29" height="8" fill="#89e051"/></g>
+<circle cx="5.00" cy="58" r="4" fill="#3572A5"/><text x="15.00" y="62" class="n">Python<tspan class="p" dx="6">97.2%</tspan></text><circle cx="164.33" cy="58" r="4" fill="#3178c6"/><text x="174.33" y="62" class="n">TypeScript<tspan class="p" dx="6">2.3%</tspan></text><circle cx="323.67" cy="58" r="4" fill="#89e051"/><text x="333.67" y="62" class="n">Shell<tspan class="p" dx="6">0.5%</tspan></text>
 </svg>
